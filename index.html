@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>حجز تجريبي | عيادة سمايل التجريبية</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #fbfaf8; --surface: #fff; --line: #dedbd4;
+    --text: #1a1a1a; --text-2: #4a4f55; --accent: #0b5f59; --notice: #fff3d6; --notice-line: #8a5a00;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 400 1.1875rem/1.8 "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+    padding: 24px 16px 48px;
+  }
+  main { max-width: 600px; margin-inline: auto; display: grid; gap: 40px; }
+  h1 { font-size: 2rem; line-height: 1.4; font-weight: 700; }
+  h2 { font-size: 1.5rem; line-height: 1.5; font-weight: 700; margin-block-end: 12px; }
+  .brand { color: var(--accent); font-weight: 700; margin-block-end: 4px; }
+  .notice { background: var(--notice); border: 2px solid var(--notice-line); border-radius: 16px; padding: 20px; }
+  .notice strong { display: block; font-size: 1.5rem; line-height: 1.5; }
+  header { display: grid; gap: 24px; }
+  .hint { color: var(--text-2); margin-block-end: 12px; }
+  ul { list-style: none; padding: 0; }
+  .prices { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding-inline: 20px; }
+  .prices li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 14px; }
+  .prices li + li { border-block-start: 1px solid var(--line); }
+  .prices small { display: block; font-size: 1.0625rem; line-height: 1.6; color: var(--text-2); }
+  .prices bdi { font-size: 1.375rem; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .slots { display: grid; gap: 12px; }
+  .slots li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 20px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <p class="brand">عيادة سمايل التجريبية</p>
+      <h1>صفحة الحجز</h1>
+    </div>
+    <div class="notice" role="note">
+      <strong>ده حجز تجريبي</strong>
+      <p>العيادة دي خيالية ومعمولة لعرض البوت بس. مفيش ميعاد حقيقي بيتحجز من هنا، والصفحة مش بتطلب ولا بتسجل أي بيانات.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>خدمات للعرض</h2>
+    <ul class="prices">
+      <li><span>كشف <small>حوالي ٢٠ دقيقة</small></span><bdi>10$</bdi></li>
+      <li><span>تنظيف جير <small>حوالي ٣٠ دقيقة</small></span><bdi>25$</bdi></li>
+      <li><span>تبييض <small>حوالي ساعة</small></span><bdi>90$</bdi></li>
+      <li><span>حشو عادي <small>حوالي ٤٥ دقيقة</small></span><bdi>30$</bdi></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>شكل المواعيد</h2>
+    <p class="hint">دي أمثلة ثابتة ومش بتتحجز. في عيادة حقيقية المريض بيختار ميعاده من هنا.</p>
+    <ul class="slots">
+      <li>السبت، الساعة ١٢ الظهر</li>
+      <li>الاتنين، الساعة ٤ العصر</li>
+      <li>الخميس، الساعة ٨ بالليل</li>
+    </ul>
+  </section>
+
+  <p>خلصت التجربة؟ ارجع لانستجرام وكمّل كلامك مع البوت.</p>
+</main>
+</body>
+</html>
